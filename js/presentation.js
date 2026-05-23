@@ -9,6 +9,7 @@ const slidesList = [
     'sections/06_history_early.html',
     'sections/07_history_middle.html',
     'sections/08_history_late.html',
+    'sections/08b_history_ic_design.html',
     'sections/09_ontology_monism.html',
     'sections/10_ontology_pantheism.html',
     'sections/11_ontology_determinism.html',
@@ -21,10 +22,12 @@ const slidesList = [
     'sections/18_ethics_oikeiosis.html',
     'sections/19_ethics_passions.html',
     'sections/20_ethics_control.html',
+    'sections/20b_philosophy_ic_design.html',
     'sections/21_values_cosmopolitanism.html',
     'sections/22_values_resilience.html',
     'sections/23_limitations.html',
     'sections/24_modern_cbt.html',
+    'sections/24b_values_ic_design.html',
     'sections/25_conclusion.html',
     'sections/26_thank_you.html'
 ];
